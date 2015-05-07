@@ -11,7 +11,7 @@ const networkType = "host"
 type driver struct{}
 
 // New provides a new instance of host driver
-func New() (string, driverapi.Driver) {
+func New(dc driverapi.DriverCallback) (string, driverapi.Driver) {
 	return networkType, &driver{}
 }
 
